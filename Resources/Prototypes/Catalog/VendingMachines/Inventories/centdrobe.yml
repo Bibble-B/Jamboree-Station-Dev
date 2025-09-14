@@ -22,6 +22,10 @@
     ADTClothingUniformJumpsuitCCCFormal: 3 #ADT
     ADTClothingUniformJumpskirtCCCFormal: 3 #ADT
     ClothingUniformJumpsuitCasualCentcom: 3 # Goobstation
+# start of harmony change: adds new centcomm pyjamas
+    ClothingUniformJumpsuitPyjamaCentcomm: 3
+    ClothingHeadPyjamaCentcomm: 3
+# end of harmony change
     ClothingHeadHatCentcom: 3
     ClothingHeadHatCentcomcap: 3
     ClothingHeadHatBeretCentcomm: 3 #Nyanotrasen
